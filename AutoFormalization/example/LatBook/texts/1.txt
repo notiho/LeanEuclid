@@ -1,0 +1,4 @@
+Puncto dato linee recte date lineam equalem coniungere. 
+ Exempli causa: Sit punctum datum A, linea quoque recta data sit BG,  cui rectam lineam equalem puncto dato A me adiungere oportet. 
+<prf>
+ Iam ergo adiunximus puncto A dato lineam equalem linee BG que est linea AE.  Et hoc est quod demonstrare voluimus. 

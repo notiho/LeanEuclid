@@ -1,0 +1,4 @@
+ Omnium duarum linearum sese secantium quilibet angulus angulo sibi opposito est equalis. Anguli quoque quattuor, qui ab eis fiunt, quattuor rectis angulis sunt equales. 
+ Verbi gratia: Sint due linee AB; GD sese secantes queque illarum aliam super punctum E.  Dico igitur angulum qui constat ex AED angulo ex GEB constanti equalem fore. Angulum quoque qui ex AEG perficitur angulo a DEB contento equari. 
+ <prf> 
+ Iam igitur ex hoc quod premisimus, manifeste apparet quod quattuor anguli qui fiunt a duabus lineis sese secantibus quattuor rectis angulis sunt equales.  Et hoc est quod demonstrare voluimus.   

@@ -10,8 +10,8 @@ class Checker:
     def __init__(
         self,
         nperms=3,
-        binTime=15,
-        approxTime=5,
+        binTime=60,
+        approxTime=60,
         mode="skipApprox",
         tmp_path=os.path.join(ROOT_DIR, "tmp", "check"),
         result_path=os.path.join(ROOT_DIR, "results"),

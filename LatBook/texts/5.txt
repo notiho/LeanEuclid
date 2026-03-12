@@ -1,0 +1,4 @@
+Omnis trianguli duorum equalium laterum anguli, qui sunt supra basim, sunt equales.  Quod si linee recte que sunt equales protrahantur, anguli qui fient sub basi erunt equales. 
+ Verbi gratia: Sit triangulus duorum equalium laterum super quem sunt ABG sitque latus AB lateri AG equale,  et protrahamus lineas BD; GE rectas super rectitudinem duarum linearum rectarum AB; AG.  Dico igitur quod angulus ABG est equalis angulo BGA et quod angulus GBD angulo BGE equatur. 
+ <prf>
+  Ergo duo anguli qui sunt supra basim trianguli duorum equalium laterum sunt equales. Et si linee recte que sunt equales protrahantur, duo anguli qui fient sub basi erunt equales.  Et hoc est quod demonstrare voluimus. 

@@ -1,0 +1,4 @@
+Si unum ex lateribus cuiuslibet trianguli in rectitudine protrahatur, angulus extrinsecus duobus intrinsecis angulis qui ei opponuntur erit equalis, et eius tres anguli qui sunt infra triangulum duobus rectis sunt equales. 
+ Exempli causa: Sit triangulus super quem sunt ABG cuius unum ex lateribus sitque BG, ad punctum D protrahatur.  Dico igitur quod angulus extrinsecus AGD duobus intrinsecis angulis qui ei opponuntur ABG; BAG equalis existit,  et quod eius tres anguli ABG; BGA; GAB qui sunt infra triangulum duobus rectis angulis sunt equales. 
+ <prf>
+  Si igitur unum ex lateribus cuiuslibet trianguli protrahatur, fiet angulus exterius qui duobus angulis intrinsecis qui ei opponuntur erit equalis, et tres anguli qui sunt infra triangulum duobus rectis sunt equales.  Et hoc est quod demonstrare voluimus. 

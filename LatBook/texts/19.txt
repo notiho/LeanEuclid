@@ -1,0 +1,4 @@
+ Maior angulus cuiuslibet trianguli longiori opponitur lateri. 
+ Exempli causa: Constituatur triangulus super quem sint ABG sitque angulus eius AGB maior angulo ABG.  Dico igitur latus AB latere AG longius esse. 
+<prf>
+ Maior igitur angulus cuiuslibet trianguli est cui longius latus subtenditur.  Et hoc est quod demonstrare voluimus. 

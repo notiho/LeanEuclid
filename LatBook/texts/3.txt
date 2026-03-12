@@ -1,0 +1,4 @@
+Propositis duabus rectis lineis inequalibus de maiori earum minori equalem abscidere. 
+ Verbi gratia: Sint due linee recte proposite que sint inequales AB; G. Sitque maior earum AB et minor G.  Oportet autem ut de maiori linea, videlicet, AB abscidamus lineam minori equalem scilicet G. 
+ <prf>
+  Iam igitur manifestum est nos de linea AB maiori secuisse lineam linee G minori equalem que est linea AZ.  Et hoc est quod demonstrare voluimus. 

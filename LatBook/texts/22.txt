@@ -1,0 +1,4 @@
+ Ex tribus rectis lineis que tribus rectis lineis datis, quarum queque due tertia sint longius, inveniantur equales quecumque sint linee triangulum constituere.  
+ Verbi gratia: Sint tres linee recte date A, B, G sintque quelibet illarum duarum linearum quecumque fuerint longius reliqua linea,  scilicet, linea A et B sint longius G et linee B et G longius A et linee a et G longius B.  Et oportet ut triangulum constituamus cuius latera lineis A et B et G sint equalia. 
+<prf>
+ lam igitur ex tribus lineis rectis KZ; ZH; HK, que tribus rectis lineis datis A, B, G sunt equales, constituimus triangulum KZH.  Et hoc est quod demonstrare voluimus. 

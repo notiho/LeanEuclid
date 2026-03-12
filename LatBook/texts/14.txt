@@ -1,0 +1,4 @@
+ Si ad punctum super rectam stans lineam due recte linee non ab una parte copulentur et fiant duo anguli ab utraque parte duobus rectis equales, queque duarum rectarum linearum in rectitudine alterius existit et fit ex eis linea una. 
+ Exempli causa: Puncto B quod est in linea recta AB due recte linee BG; BD adiungantur, que in parte una non sint posite, et fiant duo anguli GBA; ABD, qui sunt in duabus partibus, duobus rectis equales.  Dico igitur lineam GB in rectitudine linee BD existere. 
+ <prf>
+  Cum igitur ad punctum super quamlibet rectam stans lineam due recte linee non ab una parte copulantur et fiunt duo anguli, qui sunt ab utraque parte, equales duobus rectis, unaqueque duarum rectarum linearum super alterius rectitudinem sita est.  Et hoc est quod demonstrare voluimus. 

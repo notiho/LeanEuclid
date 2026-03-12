@@ -5,6 +5,7 @@ import argparse
 import random
 import tqdm
 import json
+import sys
 
 from copy import deepcopy
 from AutoFormalization.utils import *
@@ -59,7 +60,7 @@ def examples(dataset, category, num, reasoning):
         content.append(
             {
                 "type": "text",
-                "text": f"English Statement: {input_text}\nFormalized Statement: <<< {formal_statement} >>>\n",
+                "text": f"Original Statement: {input_text}\nFormalized Statement: <<< {formal_statement} >>>\n",
             }
         )
 
@@ -71,7 +72,7 @@ def main():
     parser.add_argument(
         "--dataset",
         type=str,
-        choices=["Book", "UniGeo"],
+        choices=["Book", "UniGeo", "ChinBook", "GreekBook", "AraBook", "LatBook"],
         required=True,
         help="Testing dataset",
     )
@@ -93,7 +94,7 @@ def main():
     parser.add_argument(
         "--reasoning",
         type=str,
-        choices=["text-only", "multi-modal"],
+        choices=["text-only"],
         required=True,
         help="Reasoning Type",
     )
@@ -103,9 +104,27 @@ def main():
     parser.add_argument(
         "--num_examples", type=int, default=0, help="Number of examples"
     )
+    parser.add_argument(
+        "--model",
+        type=str,
+        choices = ["deepseek-reasoner",
+                   "deepseek-chat"],
+        required = True
+    )
     args = parser.parse_args()
 
     random.seed(42)
+    
+    if args.dataset == "ChinBook":
+        source_language = "Chinese"
+    elif args.dataset == "GreekBook":
+        source_language = "Greek"
+    elif args.dataset == "AraBook":
+        source_language = "Arabic"
+    elif args.dataset == "LatBook":
+        source_language = "Latin"
+    else:
+        source_language = "English"
 
     if args.dataset == "UniGeo":
         if args.reasoning == "multi-modal":
@@ -114,9 +133,9 @@ def main():
             instruction_head = "Your task is to take an English statement of a theorem from Euclidean Geometry and formalize it using Lean 4 programming language, adhering to the following structures and guidelines:\n"
     else:
         if args.reasoning == "multi-modal":
-            instruction_head = "Your task is to take a diagram and an English statement of a theorem from Euclidean Geometry (proof is omitted using the <prf> symbol) and formalize it using Lean 4 programming language, adhering to the following structures and guidelines:\n"
+            instruction_head = f"Your task is to take a diagram and an {source_language} statement of a theorem from Euclidean Geometry (proof is omitted using the <prf> symbol) and formalize it using Lean 4 programming language, adhering to the following structures and guidelines:\n"
         else:
-            instruction_head = "Your task is to take an English statement of a theorem from Euclidean Geometry (proof is omitted using the <prf> symbol) and formalize it using Lean 4 programming language, adhering to the following structures and guidelines:\n"
+            instruction_head = f"Your task is to take an {source_language} statement of a theorem from Euclidean Geometry (proof is omitted using the <prf> symbol) and formalize it using Lean 4 programming language, adhering to the following structures and guidelines:\n"
 
     with open("AutoFormalization/statement/instruction.txt") as f:
         instruction = instruction_head + f.read()
@@ -139,7 +158,7 @@ def main():
             "result",
             "statement",
             args.dataset,
-            args.reasoning,
+            args.model,
             str(args.num_examples) + "shot",
             c,
         )
@@ -154,16 +173,23 @@ def main():
         if args.dataset == "UniGeo":
             testing_idx = range(1, 21)
         else:
-            testing_idx = [i for i in range(1, 49) if i not in [2, 6, 12, 32, 42]]
+            testing_idx = [i for i in range(1, 24) if i not in [2, 6, 12, 32, 42]]
 
         for i in tqdm.tqdm(testing_idx):
-            model = GPT4(
-                model=(
-                    "gpt-4-vision-preview"
-                    if args.reasoning == "multi-modal"
-                    else "gpt-4-1106-preview"
+            if args.model == "deepseek-reasoner":
+                model = GPT4(
+                    model = "deepseek-reasoner",
+                    base_url="https://api.deepseek.com",
+                    key_name="DEEPSEEK_API_KEY",
+                    max_tokens = 32_000
                 )
-            )
+            elif args.model == "deepseek-chat":
+                model = GPT4(
+                    model = "deepseek-chat",
+                    base_url="https://api.deepseek.com",
+                    key_name="DEEPSEEK_API_KEY"
+                )
+            
             content = deepcopy(example_content)
 
             problem_text = ""
@@ -179,7 +205,7 @@ def main():
                 problem_text += f.read()
 
             file_name = (
-                f"Prop{i:02d}.lean" if args.dataset == "Book" else f"Thm{i:02d}.lean"
+                f"Prop{i:02d}.lean" if args.dataset in ["Book", "ChinBook", "GreekBook", "AraBook", "LatBook"] else f"Thm{i:02d}.lean"
             )
             formalization_path = os.path.join(ROOT_DIR, args.dataset, c, file_name)
             with open(formalization_path) as f:
@@ -206,13 +232,13 @@ def main():
             content.append(
                 {
                     "type": "text",
-                    "text": f"English Statement: {problem_text}\nFormalized Statement: ",
+                    "text": f"Original Statement: {problem_text}\nFormalized Statement: ",
                 }
             )
 
             model.add_message("system", instruction)
             model.add_message("user", content)
-
+            
             for _ in range(args.num_query):
                 try:
                     response = model.get_response()

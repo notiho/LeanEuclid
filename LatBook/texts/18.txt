@@ -1,0 +1,4 @@
+ Longius latus cuiuslibet trianguli maiori angulo subtenditur.  Verbi gratia: Sit triangulus ABG cuius latus AG sit longius latere AB.  Dico igitur angulum ABG angulo AGB maiorem existere. 
+ Probatio huius: Quoniam latus AG latere AB longius est, abscidam ex linea AG lineam equalem linee AB sitque linea AE. Deinde copulabo duo puncta E et B protrahendo lineam EB. 
+ <prf> 
+ Cuiuslibet igitur trianguli longius latus maiori angulo subtenditur.  Et hoc est quod demonstrare voluimus. 

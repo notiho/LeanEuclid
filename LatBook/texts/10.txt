@@ -1,0 +1,4 @@
+ Rectam lineam finitam datam in duo media partiri. 
+ Verbi gratia: Sit recta linea finita data AB  quam convenit nos in duo media partiri. 
+ <prf>
+  Iam igitur divisimus lineam AB rectam datam finitam in duo media ad punctum D.  Et hoc est quod demonstrare voluimus. 

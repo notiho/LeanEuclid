@@ -1,0 +1,4 @@
+ Super rectam lineam datam in puncto in ea assignato angulum duarum rectarum linearum angulo duarum rectarum linearum dato equalem constituere. 
+ Exempli causa: Sit linea recta data AB sitque punctum in ea assignatum super quod est A. Angulus quoque datus duarum rectarum linearum angulus DGE.  Et oportet nos super lineam rectam datam AB in puncto eius A angulum duarum rectarum linearum angulo data duarum rectarum linearum DGE equalem statuere. 
+ <prf>
+  Iam igitur super lineam AB rectam datam in puncto eius A constitutus est angulus duarum rectarum linearum angulo duarum rectarum linearum dato equalis qui est angulus ZAH.  Et hoc est quod facere voluimus. 

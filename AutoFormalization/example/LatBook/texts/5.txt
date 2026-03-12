@@ -1,0 +1,4 @@
+ Superficiem equidistantium laterum dato triangulo equalem cuius angulus dato angulo duarum rectarum linearum sit equalis constituere. 
+ Verbi gratia: Sit triangulus datus ABG et angulus datus duarum rectarum linearum angulus D.  Et oportet nos constituere superficiem equidistantium laterum triangulo dato ABG equalem cuius angulus angulo D duarum rectarum linearum sit equalis. 
+ <prf>
+    Et hoc est quod demonstrare voluimus. 

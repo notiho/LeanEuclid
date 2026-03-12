@@ -1,0 +1,4 @@
+ A puncto dato super lineam rectam datam lineam rectam super rectos angulos ducere, que sit perpendicularis. 
+ Exempli causa: Sit linea recta data AB, punctum quoque datum sit punctum G,  a quo oportet nos protrahere lineam rectam super rectos angulos existentem in linea AB. 
+<prf>
+ Linea igitur GZ super lineam AB erecta est super rectos angulos. Iam ergo a puncto G linee AB protracta est linea super rectos angulos que est GZ.  Et hoc est quod facere voluimus. 

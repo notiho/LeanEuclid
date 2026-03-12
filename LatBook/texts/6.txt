@@ -1,0 +1,4 @@
+Si alicuius trianguli duo anguli fuerint equales, duo latera, que ipsis subtensa sunt, sunt equalia. 
+ Exempli causa: Sit angulus ABG trianguli a BG equalis angulo eiusdem AG b.  Dico igitur quod latus BA lateri AG equale existit. 
+ <prf>
+  Et hoc est quod demonstrare voluimus.  

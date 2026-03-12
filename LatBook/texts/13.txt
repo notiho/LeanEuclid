@@ -1,0 +1,4 @@
+ Cum linea recta super lineam rectam quolibet modo erigitur, proveniunt duo anguli aut recti aut duobus rectis equales. 
+  Exempli causa: Super lineam GD erigatur linea recta AB ex quibus proveniant duo anguli GBA; ABD.  Dico igitur duos angulos GBA; ABD aut rectos aut duobus rectis equales. 
+  <prf>
+ Cum igitur linea recta super rectam erigitur lineam quolibet modo, duo proveniunt anguli aut recti aut duobus rectis equales.  Et hoc est quod demonstrare voluimus. 

@@ -1,0 +1,4 @@
+ Ad lineam rectam infinitam datam a puncto extra eam dato lineam rectam que sit super eam perpendicularis ducere. 
+Verbi gratia: Sit linea recta data que est non finita AB, punctum quoque datum non existens super eam punctum G,  a quo oportet nos ad lineam rectam AB producere lineam que super eam stet perpendiculariter.
+<prf>
+ Iam igitur ad lineam AB rectam datam que est infinita a puncto G extra ipsam dato producta est perpendicularis super eam que est GH.  Et hoc est quod facere voluimus. 

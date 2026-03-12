@@ -1,0 +1,4 @@
+ Cum duo latera unius trianguli duobus lateribus alterius trianguli fuerint equalia, quodque suo relativo, et basis fuerit basi equalis, erunt duo anguli qui a duobus lateribus cuiusque trianguli equalibus comprehenduntur equales. 
+ Verbi gratia: Sint duo trianguli quales proposuimus super quos scribuntur ABG; DEZ sintque duo latera BA; AG unius eorum duobus lateribus alterius ED; DZ equalia, quodque suo relativo, videlicet latus AB lateri ED et latus AG lateri DZ.  Basis quoque BG basi EZ sit equalis.  Dico igitur angulum BAG angulo EDZ equalem fore. 
+ <prf> 
+ Cum ergo duo latera unius trianguli duobus lateribus alterius trianguli equantur, quodque suo relativo, et basis basi equalis existit, tunc duo anguli duobus lateribus equalibus utriusque trianguli comprehensi sunt equales.  Et hoc est quod demonstrare voluimus. 

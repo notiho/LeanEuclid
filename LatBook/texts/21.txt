@@ -1,0 +1,4 @@
+ Si a quolibet latere ex lateribus trianguli due recte linee ab eius extremitatibus exeuntes infra triangulum coniungantur, tunc ipse duobus reliquis lateribus ex lateribus trianguli minores erunt. Angulus autem, quem continebunt, maior erit angulo, qui ab illis duobus lateribus comprehenditur, 
+ Exempli causa: Sit triangulus super quem sunt ABG, et super latus BG ex lateribus trianguli ABG erigantur due recte linee exeuntes ab extremitatibus eius , et cadentes infra triangulum super quas sunt BD; DG.  Dico igitur duas lineas BD; DG duabus lineis BA; ag minores existere. Angulum autem BDG, quem comprehendunt, angulo BAG qui ab aliis continetur maiorem esse. 
+<prf>
+ Si igitur super unum ex lateribus trianguli due recte linee ab eius extremitatibus infra triangulum concurrerint, duobus reliquis trianguli lateribus minores erunt. Angulus autem, quem continebunt, angulo a duobus illis lateribus contento maior erit.  Et hoc est quod demonstrare voluimus. 

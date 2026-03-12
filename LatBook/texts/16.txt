@@ -1,0 +1,4 @@
+ Si cuiuslibet trianguli latus in rectitudine protrahatur, angulus extra triangulum cadens maior est unoquoque duorum angulorum interiorum sibi oppositorum. 
+ Exempli causa: Sit triangulus super quem sunt ABG  cuius latus BG in rectitudine ad punctum D protrahatur.  Dico igitur quod exterior angulus, qui ab AGD comprehenditur, unoquoque duorum angulorum interiorum qui sibi opponuntur maior existit, qui sunt angulus ABG et angulus BAG. 
+ <prf>
+  Si cuiuslibet igitur trianguli latus ex eius lateribus in rectitudine protrahatur, angulus extra triangulum proveniens unoquoque duorum angulorum interiorum qui ei opponuntur maior existit.  Et hoc est quod demonstrare voluimus. 

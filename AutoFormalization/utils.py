@@ -9,8 +9,9 @@ EXAMPLE_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "example")
 
 
 class GPT4:
-    def __init__(self, model="gpt-4-1106-preview", temperature=0.2, max_tokens=300):
-        self.client = OpenAI()
+    def __init__(self, model="deepseek-reasoner", base_url="https://api.deepseek.com", key_name="DEEPSEEK_API_KEY", temperature=0.2, max_tokens=8192):
+        self.client = OpenAI(api_key = os.environ.get(key_name),
+                             base_url = base_url)
         self.model = model
         self.temperature = temperature
         self.max_tokens = max_tokens
@@ -59,7 +60,7 @@ theorem {theorem_name} : {theorem} := by
 
 end {namespace}
 """
-    elif dataset == "Book":
+    elif dataset in ["Book", "ChinBook", "GreekBook"]:
         result = f"""import SystemE
 import Book
 

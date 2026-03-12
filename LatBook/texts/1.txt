@@ -1,0 +1,5 @@
+Super rectam lineam definite quantitatis triangulum equilaterum constituere. 
+ Verbi gratia: Ponatur linea recta AB definite quantitatis,
+ <prf> 
+ Triangulus igitur ABG est equalium laterum  qui, ut ostensum est, super lineam datam AB constitutus est. 
+   Et hoc est quod demonstrare voluimus. 

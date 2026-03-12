@@ -133,7 +133,7 @@ def main():
     parser.add_argument(
         "--reasoning",
         type=str,
-        choices=["text-only", "multi-modal"],
+        choices=["text-only"],
         required=True,
         help="Reasoning Type",
     )
@@ -142,6 +142,13 @@ def main():
     )
     parser.add_argument(
         "--num_examples", type=int, default=0, help="Number of examples"
+    )
+    parser.add_argument(
+        "--model",
+        type=str,
+        choices = ["deepseek-reasoner",
+                   "deepseek-chat"],
+        required = True
     )
     args = parser.parse_args()
 
@@ -162,7 +169,7 @@ def main():
             "result",
             "proof",
             args.dataset,
-            args.reasoning,
+            args.model,
             str(args.num_examples) + "shot",
             c,
         )
@@ -179,22 +186,29 @@ def main():
             testing_idx = range(1, 21)
         else:
             namespace = "Elements.Book1"
-            testing_idx = [i for i in range(1, 49) if i not in [2, 6, 12, 32, 42]]
+            testing_idx = [i for i in range(1, 24) if i not in [2, 6, 12, 32, 42]]
 
         for i in tqdm.tqdm(testing_idx):
-            model = GPT4(
-                model=(
-                    "gpt-4-vision-preview"
-                    if args.reasoning == "multi-modal"
-                    else "gpt-4-1106-preview"
+            if args.model == "deepseek-reasoner":
+                model = GPT4(
+                    model = "deepseek-reasoner",
+                    base_url="https://api.deepseek.com",
+                    key_name="DEEPSEEK_API_KEY",
+                    max_tokens = 32_000
                 )
-            )
+            elif args.model == "deepseek-chat":
+                model = GPT4(
+                    model = "deepseek-chat",
+                    base_url="https://api.deepseek.com",
+                    key_name="DEEPSEEK_API_KEY"
+                )
+            
             content = deepcopy(example_content)
 
             if args.dataset == "UniGeo":
                 input_text = ""
                 diagram2text_path = os.path.join(
-                    ROOT_DIR, args.dataset, c, "diagrams2texts", f"{i}.txt"
+                    ROOT_DIR, args.dataset, c, "diagrams2texts", "{i}.txt"
                 )
                 with open(diagram2text_path) as f:
                     input_text += f.read().rstrip("\n") + " "

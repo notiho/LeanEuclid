@@ -1,0 +1,4 @@
+ Datum angulum rectilineum in duo media secare. 
+ Exempli causa: Sit angulus datus rectilineus angulus bag  quem nos in duo media oportet secare. 
+<prf>
+ Iam igitur divisimus angulum BAG datum rectilineum in duo media cum linea AZ.  Et hoc est quod demonstrare voluimus. 

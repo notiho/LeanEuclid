@@ -1,0 +1,4 @@
+ Omnia duo latera cuiuslibet trianguli ex eius lateribus quecumque latera sint, cum coniunguntur, reliquo tertio Iatere sunt longius.  
+ Verbi gratia: Describatur triangulus super quem sint ABG.  Dico igitur quod omnia duo latera trianguli ABG quecumque latera sint, longius sunt reliquo latere,  videlicet, latera AB; BG longius latere AG et latera AG et GB longius latere AB et latera BA; AG longius latere BG. 
+<prf>
+ Omnia igitur duo latera cuiuslibet trianguli, quecumque latera sint, cum coniunguntur, reliquo latere sunt longius.  Et hoc est quod dernonstrare voluimus. 

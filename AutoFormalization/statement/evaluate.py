@@ -12,7 +12,7 @@ def main():
     parser.add_argument(
         "--dataset",
         type=str,
-        choices=["Book", "UniGeo"],
+        choices=["Book", "ChinBook", "UniGeo", "GreekBook", "AraBook", "LatBook"],
         required=True,
         help="Testing dataset",
     )
@@ -40,12 +40,19 @@ def main():
     parser.add_argument(
         "--reasoning",
         type=str,
-        choices=["text-only", "multi-modal"],
+        choices=["text-only"],
         required=True,
         help="Reasoning Type",
     )
     parser.add_argument(
         "--num_examples", type=int, default=0, help="Number of examples"
+    )
+    parser.add_argument(
+        "--model",
+        type=str,
+        choices = ["deepseek-reasoner",
+                   "deepseek-chat"],
+        required = True
     )
     args = parser.parse_args()
 
@@ -59,7 +66,7 @@ def main():
             "result",
             "statement",
             args.dataset,
-            args.reasoning,
+            args.model,
             str(args.num_examples) + "shot",
             c,
         )
@@ -68,7 +75,7 @@ def main():
             "result",
             "equivalence",
             args.dataset,
-            args.reasoning,
+            args.model,
             str(args.num_examples) + "shot",
             c,
         )
@@ -89,7 +96,7 @@ def main():
         if args.dataset == "UniGeo":
             testing_idx = range(1, 21)
         else:
-            testing_idx = [i for i in range(1, 49) if i not in [2, 6, 12, 32, 42]]
+            testing_idx = [i for i in range(1, 24) if i not in [2, 6, 12, 32, 42]]
 
         tot += len(testing_idx)
 

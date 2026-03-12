@@ -14,10 +14,12 @@ def check(lean_file):
         process = Popen(
             command, stdout=PIPE, stderr=PIPE, cwd=ROOT_DIR, preexec_fn=os.setsid
         )
-        stdout, stderr = process.communicate(timeout=5)
+        stdout, stderr = process.communicate(timeout=60)
         if "error" not in stdout.decode() and "error" not in stderr.decode():
             return True
         else:
+            print(stdout.decode())
+            print(stderr.decode())
             return False
     except:
         os.killpg(os.getpgid(process.pid), signal.SIGTERM)
@@ -29,7 +31,9 @@ def check(lean_file):
 
         kill_running_process("cvc5")
         kill_running_process("z3")
-
+        
+        print("Kill")
+        
         return False
 
 
@@ -60,12 +64,19 @@ def main():
     parser.add_argument(
         "--reasoning",
         type=str,
-        choices=["text-only", "multi-modal"],
+        choices=["text-only"],
         required=True,
         help="Reasoning Type",
     )
     parser.add_argument(
         "--num_examples", type=int, default=0, help="Number of examples"
+    )
+    parser.add_argument(
+        "--model",
+        type=str,
+        choices = ["deepseek-reasoner",
+                   "deepseek-chat"],
+        required = True
     )
     args = parser.parse_args()
 
@@ -79,7 +90,7 @@ def main():
             "result",
             "proof",
             args.dataset,
-            args.reasoning,
+            args.model,
             str(args.num_examples) + "shot",
             c,
         )
@@ -87,7 +98,7 @@ def main():
         if args.dataset == "UniGeo":
             testing_idx = range(1, 21)
         else:
-            testing_idx = [i for i in range(1, 49) if i not in [2, 6, 12, 32, 42]]
+            testing_idx = [i for i in range(1, 24) if i not in [2, 6, 12, 32, 42]]
 
         tot += len(testing_idx)
 

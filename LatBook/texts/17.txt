@@ -1,0 +1,4 @@
+ Omnes duo anguli ex angulis cuiuslibet trianguli, qualescumque anguli sint, duobus rectis angulis sunt minores, qualiscumque sit triangulus. 
+ Exempli causa: Constituatur triangulus super quem sunt ABG.  Dico igitur quod duo anguli qui constant ex ABG et BAG duobus rectis angulis sunt minores, et quod anguli qui fiunt ex ABG et AGB duobus rectis minores existunt, et quod anguli qui constituuntur ex BGA et GAB duobus rectis angulis minores inveniuntur. 
+ <prf>
+  Et similiter fit in omni triangulo.  Et hoc est quod demonstrare voluimus. 
