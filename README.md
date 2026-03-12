@@ -1,3 +1,9 @@
+Autoformalizing Historic Editions of the Elements
+=================================================
+This repository is a fork of [LeanEuclid](https://github.com/loganrjmurphy/LeanEuclid) (for the original Readme, see below) to test autoformalization of historical editions of the *Elements*. Currently, we only include the first 20 propositions (plus some additional ones to replace propositions used as few-shot examples) of one Greek, Arabic, Latin, and Chinese edition respectively. The former three have been sourced from the [Bibliotheca Polyglotta](https://www2.hf.uio.no/polyglotta/index.php), while the latter is from our own faithful transcription of the 1607 Chinese edition. 
+
+The code has been updated to use DeepSeek by default.
+
 Autoformalizing Euclidean Geometry
 ==================================
 
